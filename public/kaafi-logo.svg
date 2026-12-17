@@ -1,0 +1,17 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 30H80L60 70H40L20 30Z" class="stroke-primary fill-transparent" stroke-width="5"/>
+<path d="M50 20V80" class="stroke-primary" stroke-width="5"/>
+<style>
+    .stroke-primary {
+        stroke: hsl(210, 90%, 50%);
+    }
+    .fill-transparent {
+        fill: transparent;
+    }
+    @media (prefers-color-scheme: dark) {
+        .stroke-primary {
+            stroke: hsl(210, 90%, 60%);
+        }
+    }
+</style>
+</svg>
